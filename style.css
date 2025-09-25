@@ -1,0 +1,54 @@
+a{
+    text-decoration: none;
+    color: white;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    background-color: #272C3D;
+
+}
+.csgo{
+    background-image: url(./Bg.png);
+    background-repeat: no-repeat;
+    margin-left: 100px;
+}
+body{
+    background-color: black;
+}
+.card{
+    width: 297px;
+    height: 221px;
+    display: flex;  
+    margin-left: 250px;
+}
+p{
+    color:#fff;
+}
+h1{
+    color: #fff;
+}
+.box{
+    background-color: #1B1E27;
+
+
+}
+.div{
+    width: 740px;
+    height: 298px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.div{
+    display: flex;
+    align-items: center;
+    margin-left: 350px;
+    
+}
+.play h1{
+    display: flex;
+    align-items: center;
+    margin-left: 350px;
+}
+
